@@ -1,6 +1,6 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 29.11.2026 12:58
+**Automatisch generiert am:** 30.11.2026 14:56
 **Anzahl Jobs:** 220
 
 ## Inhaltsverzeichnis
@@ -261,7 +261,7 @@
 
 ## Schema-Übersicht
 
-**Anzahl Schemas:** 259
+**Anzahl Schemas:** 260
 
 | Schema | Beschreibung | Anzahl Jobs | Anzahl Tabellen |
 |--------|--------------|-------------|-----------------|
@@ -392,6 +392,7 @@
 | alw_gewaesserraum_v1 | Amt für Landwirtschaft | 2 | 1 |
 | alw_landwirtschaft_tierhaltung_v1 | Amt für Landwirtschaft | 1 | 11 |
 | alw_strukturverbesserungen | Amt für Landwirtschaft | 2 | 51 |
+| alw_tiergesundheit_eindaemmungsbarrieren_bund_v1 | Amt für Landwirtschaft | 1 | 2 |
 | alw_tiergesundheit_eindaemmungsbarrieren_pub_v2 | Amt für Landwirtschaft | 1 | 2 |
 | alw_tiergesundheit_eindaemmungsbarrieren_v2 | Amt für Landwirtschaft | 1 | 2 |
 | alw_tiergesundheit_pflanzengesundheit_massnahmen_v1 | Amt für Landwirtschaft | 1 | 3 |
@@ -1380,12 +1381,15 @@
 **Schedule:** `H H(1-3) * * *` (~1-3h)
 
 **Quell-Tabellen:**
+- alw_tiergesundheit_eindaemmungsbarrieren_bund_v1.contnmntwthnstate_containmentbarriergap
+- alw_tiergesundheit_eindaemmungsbarrieren_bund_v1.modinfo
 - alw_tiergesundheit_eindaemmungsbarrieren_pub_v2.modinfo
 - alw_tiergesundheit_eindaemmungsbarrieren_pub_v2.tiergesundheit_eindaemmungsbarrieren
 - alw_tiergesundheit_eindaemmungsbarrieren_v2.modinfo
 - alw_tiergesundheit_eindaemmungsbarrieren_v2.tiergesundheit_eindaemmungsbarrieren
 
 **Ziel-Tabellen:**
+- alw_tiergesundheit_eindaemmungsbarrieren_bund_v1.modinfo
 - alw_tiergesundheit_eindaemmungsbarrieren_pub_v2.modinfo
 - alw_tiergesundheit_eindaemmungsbarrieren_v2.modinfo
 
