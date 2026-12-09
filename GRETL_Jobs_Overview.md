@@ -1,6 +1,6 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 08.12.2026 15:12
+**Automatisch generiert am:** 09.12.2026 17:40
 **Anzahl Jobs:** 220
 
 ## Inhaltsverzeichnis
