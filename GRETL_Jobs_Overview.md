@@ -1,7 +1,7 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 16.12.2026 00:01
-**Anzahl Jobs:** 221
+**Automatisch generiert am:** 16.12.2026 15:06
+**Anzahl Jobs:** 222
 
 ## Inhaltsverzeichnis
 
@@ -14,7 +14,7 @@
 
 ## Zeitgesteuerte Jobs (Cron)
 
-**Anzahl:** 69
+**Anzahl:** 68
 
 | Job | Status | Cron Schedule | Beschreibung |
 |-----|--------|---------------|--------------|
@@ -77,7 +77,6 @@
 | arp_nutzungsplanung_planregister_export | Aktiv | `H H(1-3) * * *` | ~1-3h |
 | arp_nutzungsvereinbarung_pub | Aktiv | `H H(1-3) * * *` | ~1-3h |
 | arp_solaranlagen_bewilligungsverfahren | Aktiv | `H H(5-6) * * *` | ~5-6h |
-| awjf_efj | Aktiv | `H H(4-5) * * *` | ~4-5h |
 | awjf_forstreviere_pub | Aktiv | `H H(1-3) * * *` | ~1-3h |
 | awjf_programm_biodiversitaet_wald_pub | Aktiv | `H H(1-3) * * *` | ~1-3h |
 | awjf_schutzwald_pub | Aktiv | `H H(1-3) * * *` | ~1-3h |
@@ -114,7 +113,7 @@
 
 ## Manuelle Jobs
 
-**Anzahl:** 139
+**Anzahl:** 141
 
 | Job | Status |
 |-----|--------|
@@ -193,6 +192,7 @@
 | alw_gewaesserraum_pub | Aktiv |
 | alw_strukturverbesserungen_suissemelio | Aktiv |
 | alw_zonengrenzen_import | Aktiv |
+| amb_verkehrskonzept_kkw_goesgen_pub | Aktiv |
 | arp_fruchtfolgeflaechen_kompensation_pub | Aktiv |
 | arp_isos_inventar_pub | Aktiv |
 | arp_kulturgueterschutzobjekte_pub | Aktiv |
@@ -232,6 +232,7 @@
 | awa_energieberater_pub | Aktiv |
 | awjf_bestandeshinweiskarte_pub | Aktiv |
 | awjf_biotopbaeume_import | Aktiv |
+| awjf_efj | Aktiv |
 | awjf_gesuchsteller | Aktiv |
 | awjf_gewaesser_fischerei_pub | Aktiv |
 | awjf_jagdreviere_jagdbanngebiete_pub | Aktiv |
@@ -262,7 +263,7 @@
 
 ## Schema-Übersicht
 
-**Anzahl Schemas:** 263
+**Anzahl Schemas:** 264
 
 | Schema | Beschreibung | Anzahl Jobs | Anzahl Tabellen |
 |--------|--------------|-------------|-----------------|
@@ -402,6 +403,7 @@
 | alw_tiergesundheit_pflanzengesundheit_massnahmen_v1 | Amt für Landwirtschaft | 1 | 3 |
 | alw_uebersteuerung_fff_v2 | Amt für Landwirtschaft | 1 | 1 |
 | alw_zonengrenzen | Amt für Landwirtschaft | 1 | 6 |
+| amb_verkehrskonzept_kkw_goesgen_v1 | amb_verkehrskonzept_kkw_goesgen_v1 | 1 | 3 |
 | amb_zivilschutz_adressen_staging_pub | amb_zivilschutz_adressen_staging_pub | 1 | 1 |
 | arp_agglomerationsprogramme | Amt für Raumplanung | 1 | 13 |
 | arp_arbeitszonenbewirtschaftung_pub_v2 | Amt für Raumplanung | 1 | 1 |
@@ -1891,19 +1893,6 @@
 
 **Ziel-Tabellen:**
 - avt_bodenfaktor.bodenfaktor
-
----
-
-### awjf_efj
-
-**Status:** Aktiv
-**Trigger:** cron
-**Pfad:** `../gretljobs/awjf_efj`
-**Schedule:** `H H(4-5) * * *` (~4-5h)
-
-**Quell-Tabellen:**
-- LATERAL
-- awjf_efj_v1.efj_abgaenge
 
 ---
 
@@ -4188,6 +4177,19 @@
 
 ---
 
+### amb_verkehrskonzept_kkw_goesgen_pub
+
+**Status:** Aktiv
+**Trigger:** manual
+**Pfad:** `../gretljobs/amb_verkehrskonzept_kkw_goesgen_pub`
+
+**Quell-Tabellen:**
+- amb_verkehrskonzept_kkw_goesgen_v1.verkehrsknzpt_kkw_hauptrettungsachse
+- amb_verkehrskonzept_kkw_goesgen_v1.verkehrsknzpt_kkw_sperrstellen
+- amb_verkehrskonzept_kkw_goesgen_v1.verkehrsknzpt_kkw_vp_freihaltung_ra
+
+---
+
 ### arp_fruchtfolgeflaechen_kompensation_pub
 
 **Status:** Aktiv
@@ -5245,6 +5247,18 @@
 
 **Ziel-Tabellen:**
 - awjf_programm_biodiversitaet_wald_v1.biodiversitt_wald_biotopbaum
+
+---
+
+### awjf_efj
+
+**Status:** Aktiv
+**Trigger:** manual
+**Pfad:** `../gretljobs/awjf_efj`
+
+**Quell-Tabellen:**
+- LATERAL
+- awjf_efj_v1.efj_abgaenge
 
 ---
 
