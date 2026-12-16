@@ -1,7 +1,7 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 14.12.2026 20:27
-**Anzahl Jobs:** 220
+**Automatisch generiert am:** 16.12.2026 00:01
+**Anzahl Jobs:** 221
 
 ## Inhaltsverzeichnis
 
@@ -114,7 +114,7 @@
 
 ## Manuelle Jobs
 
-**Anzahl:** 138
+**Anzahl:** 139
 
 | Job | Status |
 |-----|--------|
@@ -175,6 +175,7 @@
 | agi_check_ili_export | Aktiv |
 | agi_dmav_dauerndebodenverschiebungen_export | Aktiv |
 | agi_dmav_fixpunkte3_import | Aktiv |
+| agi_dmav_nomenklatur_import | Aktiv |
 | agi_dmav_rohrleitungen_export | Aktiv |
 | agi_dmav_toleranzstufen_export | Aktiv |
 | agi_layer_rollout | Aktiv |
@@ -261,7 +262,7 @@
 
 ## Schema-Übersicht
 
-**Anzahl Schemas:** 260
+**Anzahl Schemas:** 263
 
 | Schema | Beschreibung | Anzahl Jobs | Anzahl Tabellen |
 |--------|--------------|-------------|-----------------|
@@ -345,7 +346,9 @@
 | afu_schutzbauten_v1 | Amt für Umwelt | 1 | 40 |
 | afu_stehende_gewaesser_v1 | Amt für Umwelt | 2 | 1 |
 | afu_stoerfallverordnung_v1 | Amt für Umwelt | 1 | 8 |
+| afu_stoffe_feststoffe_pub_v1 | Amt für Umwelt | 1 | 2 |
 | afu_stoffe_feststoffe_v1 | Amt für Umwelt | 1 | 9 |
+| afu_stoffe_grundwasser_pub_v1 | Amt für Umwelt | 1 | 2 |
 | afu_stoffe_grundwasser_v1 | Amt für Umwelt | 1 | 9 |
 | afu_wasserbewirtschaftung_pub_v2 | Amt für Umwelt | 1 | 2 |
 | afu_wasserversorg_obj_v1 | Amt für Umwelt | 1 | 15 |
@@ -361,7 +364,8 @@
 | agi_av_meldewesen_import_v1 | Amt für Geoinformation | 1 | 1 |
 | agi_av_meldewesen_work_v1 | Amt für Geoinformation | 2 | 1 |
 | agi_av_mocheckso | Amt für Geoinformation | 1 | 1 |
-| agi_dm01avso24 | Amt für Geoinformation | 18 | 81 |
+| agi_dm01avso24 | Amt für Geoinformation | 19 | 82 |
+| agi_dmav_nomenklatur_v1 | Amt für Geoinformation | 1 | 4 |
 | agi_gb2av | Amt für Geoinformation | 1 | 3 |
 | agi_gb2av_controlling | Amt für Geoinformation | 1 | 2 |
 | agi_gebaeudeinformationen_pub_v1 | Amt für Geoinformation | 2 | 1 |
@@ -3715,6 +3719,7 @@
 **Pfad:** `../gretljobs/afu_stoffe_feststoffe_pub`
 
 **Quell-Tabellen:**
+- afu_stoffe_feststoffe_pub_v1.abfallklasse_vvea
 - afu_stoffe_feststoffe_v1.analysegruppe
 - afu_stoffe_feststoffe_v1.analysewert
 - afu_stoffe_feststoffe_v1.aparameter
@@ -3724,6 +3729,9 @@
 - afu_stoffe_feststoffe_v1.labor
 - afu_stoffe_feststoffe_v1.probenahmestelle
 - afu_stoffe_feststoffe_v1.wert_berechnet
+
+**Ziel-Tabellen:**
+- afu_stoffe_feststoffe_pub_v1.feldprobe
 
 ---
 
@@ -3735,6 +3743,7 @@
 
 **Quell-Tabellen:**
 - LATERAL
+- afu_stoffe_grundwasser_pub_v1.beurteilungsklasse
 - afu_stoffe_grundwasser_v1.analysegruppe
 - afu_stoffe_grundwasser_v1.analysewert
 - afu_stoffe_grundwasser_v1.aparameter
@@ -3744,6 +3753,9 @@
 - afu_stoffe_grundwasser_v1.labor
 - afu_stoffe_grundwasser_v1.probenahmestelle
 - afu_stoffe_grundwasser_v1.wert_berechnet
+
+**Ziel-Tabellen:**
+- afu_stoffe_grundwasser_pub_v1.feldprobe
 
 ---
 
@@ -3782,6 +3794,35 @@
 **Status:** Aktiv
 **Trigger:** manual
 **Pfad:** `../gretljobs/agi_dmav_fixpunkte3_import`
+
+---
+
+### agi_dmav_nomenklatur_import
+
+**Status:** Aktiv
+**Trigger:** manual
+**Pfad:** `../gretljobs/agi_dmav_nomenklatur_import`
+
+**Quell-Tabellen:**
+- agi_dm01avso24.nomenklatur_flurname
+- agi_dm01avso24.nomenklatur_flurnamepos
+- agi_dm01avso24.nomenklatur_gelaendename
+- agi_dm01avso24.nomenklatur_gelaendenamepos
+- agi_dm01avso24.nomenklatur_nknachfuehrung
+- agi_dm01avso24.nomenklatur_ortsname
+- agi_dm01avso24.nomenklatur_ortsnamepos
+- agi_dm01avso24.t_ili2db_basket
+- agi_dm01avso24.t_ili2db_dataset
+- agi_dmav_nomenklatur_v1.nomenklatur_flurname
+- agi_dmav_nomenklatur_v1.nomenklatur_gelaendename
+- agi_dmav_nomenklatur_v1.nomenklatur_nknachfuehrung
+- agi_dmav_nomenklatur_v1.nomenklatur_ortsname
+
+**Ziel-Tabellen:**
+- agi_dm01avso24.nomenklatur_flurname
+- agi_dm01avso24.nomenklatur_gelaendename
+- agi_dm01avso24.nomenklatur_nknachfuehrung
+- agi_dm01avso24.nomenklatur_ortsname
 
 ---
 
