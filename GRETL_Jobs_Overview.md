@@ -1,6 +1,6 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 20.12.2026 09:56
+**Automatisch generiert am:** 21.12.2026 11:32
 **Anzahl Jobs:** 222
 
 ## Inhaltsverzeichnis
@@ -331,7 +331,7 @@
 | afu_naturgefahren_pub_v2 | Amt für Umwelt | 1 | 1 |
 | afu_naturgefahren_staging_v1 | Amt für Umwelt | 1 | 24 |
 | afu_naturgefahren_staging_v2 | Amt für Umwelt | 2 | 33 |
-| afu_naturgefahren_v1 | Amt für Umwelt | 1 | 22 |
+| afu_naturgefahren_v1 | Amt für Umwelt | 1 | 27 |
 | afu_naturgefahren_v2 | Amt für Umwelt | 1 | 2 |
 | afu_naturgefahrenhinweiskarte_pub_v1 | Amt für Umwelt | 1 | 1 |
 | afu_naturgefahrenhinweiskarte_v1 | Amt für Umwelt | 1 | 9 |
@@ -3239,6 +3239,10 @@
 - afu_naturgefahren_v1.befundueberschwemmungstatisch
 - afu_naturgefahren_v1.befundufererosion
 - afu_naturgefahren_v1.bericht
+- afu_naturgefahren_v1.kennwertuebermurungfliessgeschwindigkeit
+- afu_naturgefahren_v1.kennwertuebermurungfliesstiefe
+- afu_naturgefahren_v1.kennwertueberschwemmungfliessgeschwindigkeit
+- afu_naturgefahren_v1.kennwertueberschwemmungfliesstiefe
 - afu_naturgefahren_v1.pq_jaehrlichkeit_bergfelssturz
 - afu_naturgefahren_v1.pq_jaehrlichkeit_hangmure
 - afu_naturgefahren_v1.pq_jaehrlichkeit_spontanerutschung
@@ -3255,6 +3259,7 @@
 - splited
 
 **Ziel-Tabellen:**
+- afu_gefahrenkartierung.gefahrenkartirung_punktsignatur
 - afu_naturgefahren_staging_v1.abklaerungsperimeter
 - afu_naturgefahren_staging_v1.dokumente_pro_gemeinde
 - afu_naturgefahren_staging_v1.erhebungsgebiet
@@ -3279,6 +3284,7 @@
 - afu_naturgefahren_staging_v1.t_ili2db_basket
 - afu_naturgefahren_staging_v1.t_ili2db_dataset
 - afu_naturgefahren_staging_v1.ufererosion
+- afu_naturgefahren_v1.fliessrichtungspfeil
 - der
 - f
 - gk_poly
