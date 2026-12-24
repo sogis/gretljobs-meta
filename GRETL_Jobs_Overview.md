@@ -1,7 +1,7 @@
 # GRETL Jobs Übersicht
 
-**Automatisch generiert am:** 23.12.2026 11:12
-**Anzahl Jobs:** 222
+**Automatisch generiert am:** 24.12.2026 11:11
+**Anzahl Jobs:** 223
 
 ## Inhaltsverzeichnis
 
@@ -113,7 +113,7 @@
 
 ## Manuelle Jobs
 
-**Anzahl:** 141
+**Anzahl:** 142
 
 | Job | Status |
 |-----|--------|
@@ -236,6 +236,7 @@
 | awjf_gesuchsteller | Aktiv |
 | awjf_gewaesser_fischerei_pub | Aktiv |
 | awjf_jagdreviere_jagdbanngebiete_pub | Aktiv |
+| awjf_nachteilige_nutzung_pub | Aktiv |
 | awjf_nais_schutzwald_pub | Aktiv |
 | awjf_rodung_rodungsersatz_pub | Aktiv |
 | awjf_samenerntekataster_pub | Aktiv |
@@ -263,7 +264,7 @@
 
 ## Schema-Übersicht
 
-**Anzahl Schemas:** 264
+**Anzahl Schemas:** 265
 
 | Schema | Beschreibung | Anzahl Jobs | Anzahl Tabellen |
 |--------|--------------|-------------|-----------------|
@@ -373,7 +374,7 @@
 | agi_grundbuchplan_pub | Amt für Geoinformation | 1 | 2 |
 | agi_gwr_pub_v1 | Amt für Geoinformation | 3 | 2 |
 | agi_gwr_v1 | Amt für Geoinformation | 1 | 3 |
-| agi_hoheitsgrenzen_pub | Amt für Geoinformation | 37 | 12 |
+| agi_hoheitsgrenzen_pub | Amt für Geoinformation | 38 | 12 |
 | agi_hoheitsgrenzen_v1 | Amt für Geoinformation | 2 | 6 |
 | agi_kartenkatalog_v2 | Amt für Geoinformation | 1 | 2 |
 | agi_lk_netzgebiete_v1 | Amt für Geoinformation | 1 | 4 |
@@ -470,11 +471,12 @@
 | awjf_bestandeshinweiskarte_v1 | Amt für Wald, Jagd und Fischerei | 1 | 1 |
 | awjf_efj_geodaten_upload_v1 | Amt für Wald, Jagd und Fischerei | 1 | 2 |
 | awjf_efj_v1 | Amt für Wald, Jagd und Fischerei | 1 | 1 |
-| awjf_forstreviere | Amt für Wald, Jagd und Fischerei | 5 | 3 |
+| awjf_forstreviere | Amt für Wald, Jagd und Fischerei | 6 | 3 |
 | awjf_gesuchsteller | Amt für Wald, Jagd und Fischerei | 2 | 1 |
 | awjf_holznutzungsbewilligung_pub_v1 | Amt für Wald, Jagd und Fischerei | 1 | 2 |
 | awjf_holznutzungsbewilligung_staging_v1 | Amt für Wald, Jagd und Fischerei | 1 | 10 |
 | awjf_jagdreviere_jagdbanngebiete_v1 | Amt für Wald, Jagd und Fischerei | 2 | 4 |
+| awjf_nachteilige_nutzung_v1 | Amt für Wald, Jagd und Fischerei | 1 | 7 |
 | awjf_nais_schutzwald_pub_v1 | Amt für Wald, Jagd und Fischerei | 1 | 2 |
 | awjf_nais_schutzwald_v1 | Amt für Wald, Jagd und Fischerei | 1 | 1 |
 | awjf_programm_biodiversitaet_wald_v1 | Amt für Wald, Jagd und Fischerei | 2 | 7 |
@@ -5302,6 +5304,27 @@
 - awjf_jagdreviere_jagdbanngebiete_v1.jagdbanngebiete_jagdbanngebiete_art
 - awjf_jagdreviere_jagdbanngebiete_v1.jagdreviere_hegering
 - awjf_jagdreviere_jagdbanngebiete_v1.jagdreviere_jagdreviere
+
+---
+
+### awjf_nachteilige_nutzung_pub
+
+**Status:** Aktiv
+**Trigger:** manual
+**Pfad:** `../gretljobs/awjf_nachteilige_nutzung_pub`
+
+**Quell-Tabellen:**
+- agi_hoheitsgrenzen_pub.hoheitsgrenzen_gemeindegrenze
+- awjf_forstreviere.forstreviere_forstkreis
+- awjf_forstreviere.forstreviere_forstrevier
+- awjf_forstreviere.forstreviere_forstreviergeometrie
+- awjf_nachteilige_nutzung_v1.flaeche
+- awjf_nachteilige_nutzung_v1.nachteilige_nutzung
+- awjf_nachteilige_nutzung_v1.nachteilige_nutzung_art_bewilligungsverfahren
+- awjf_nachteilige_nutzung_v1.nachteilige_nutzung_entscheid
+- awjf_nachteilige_nutzung_v1.nachteilige_nutzung_verfahrensstatus
+- awjf_nachteilige_nutzung_v1.nachteilige_nutzung_zustaendigkeit
+- awjf_nachteilige_nutzung_v1.punkt
 
 ---
 
